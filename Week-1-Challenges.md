@@ -1,10 +1,15 @@
-###  Create a Menu 
+## Create a Menu 
  Code Link
 
 
-###  IntByReferene 
+## IntByReferene 
  Code Link
 
 
-###  Matrix 
+##  Matrix 
 [Code Link](https://github.com/adhithin/adi-personal/blob/main/Matrix.java)
+
+### Top Skills 
+
+1. 2D Arrays 
+2. Nested For Loops 
